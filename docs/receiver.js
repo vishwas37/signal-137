@@ -8,7 +8,7 @@ const sky = get('sky');
 const targets = get('targets');
 const storageKey = 'signal137-v1';
 const last = chapters.length*2;
-let stage = 0, browsing = false, selected = 136, audio;
+let stage = 0, browsing = false, selected = stars.indexOf(137), audio;
 try {
   const saved = Number(localStorage.getItem(storageKey));
   if (Number.isInteger(saved) && saved >= 0 && saved <= last+1) stage = saved;
